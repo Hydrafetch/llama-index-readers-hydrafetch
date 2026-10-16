@@ -14,7 +14,7 @@ Load one page, a list of pages, or a whole site into an index as clean Markdown,
 pip install llama-index-readers-hydrafetch
 ```
 
-Create a key at [app.hydrafetch.com](https://app.hydrafetch.com) and set it:
+Copy your key from [app.hydrafetch.com](https://app.hydrafetch.com) and set it:
 
 ```bash
 export HYDRAFETCH_API_KEY="hf_..."
