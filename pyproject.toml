@@ -20,7 +20,7 @@ dependencies = ["llama-index-core>=0.12,<0.16", "hydrafetch>=0.1.1"]
 
 [project.urls]
 Homepage = "https://hydrafetch.com"
-Documentation = "https://docs.hydrafetch.com"
+Documentation = "https://hydrafetch.com/docs"
 Source = "https://github.com/Hydrafetch/llama-index-readers-hydrafetch"
 Issues = "https://github.com/Hydrafetch/llama-index-readers-hydrafetch/issues"
 

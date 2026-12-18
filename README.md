@@ -179,7 +179,7 @@ Tests run offline against fake clients and spend no credits.
 
 ## Links
 
-- [Documentation](https://docs.hydrafetch.com)
+- [Documentation](https://hydrafetch.com/docs)
 - [OpenAPI specification](https://api.hydrafetch.com/openapi.json)
 - [MCP server and editor setup](https://hydrafetch.com/mcp)
 - [Python client](https://github.com/Hydrafetch/python-sdk) — the client this reader wraps
